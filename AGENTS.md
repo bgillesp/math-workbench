@@ -67,13 +67,8 @@ mention new dependencies or unsafe code. PR titles follow Conventional Commits s
 
 ## Docs
 
-Docs in the repository describe the system as it currently stands, and its history is left to git,
-issues, and PRs. Specs and implementation plans don't reach `main`, though a branch can keep working
-copies in `docs/wip/`.
-
 **Architecture.** High-level details of system architecture are in `docs/architecture/overview.md`.
 The document should be updated for large changes in the PR that implements them.
 
-**ADRs.** Records of the hard-to-reverse architecture decisions in force are in `docs/decisions/`,
-and an ADR that's retired is deleted. See `docs/decisions/README.md` for more detail when asked to
-write or change ADRs.
+**ADRs.** Records of the hard-to-reverse architecture decisions in force are in `docs/decisions/`
+See `docs/decisions/README.md` for more detail when asked to write or change ADRs.
