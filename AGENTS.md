@@ -70,5 +70,5 @@ mention new dependencies or unsafe code. PR titles follow Conventional Commits s
 **Architecture.** High-level details of system architecture are in `docs/architecture/overview.md`.
 The document should be updated for large changes in the PR that implements them.
 
-**ADRs.** Records of the hard-to-reverse architecture decisions in force are in `docs/decisions/`
+**ADRs.** Records of the hard-to-reverse architecture decisions in force are in `docs/decisions/`.
 See `docs/decisions/README.md` for more detail when asked to write or change ADRs.
