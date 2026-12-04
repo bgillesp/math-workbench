@@ -70,15 +70,5 @@ mention new dependencies or unsafe code. PR titles follow Conventional Commits s
 **Architecture.** High-level details of system architecture are in `docs/architecture/overview.md`.
 The document should be updated for large changes in the PR that implements them.
 
-**ADRs.** Records of hard-to-reverse architecture decisions are in `docs/decisions/`. ADRs currently
-in force are found in `active/`, and those that have been retired are in `inactive/`. See
-`docs/decisions/README.md` for more detail when asked to write or change ADRs.
-
-**Design docs.** When a change is large enough to need a dedicated design document, the doc is
-committed to the repository as a historical record, saved as `docs/design/YYYY-MM-DD-<topic>.md` and
-dated the day it was first written. Design documents may change freely during development. Before
-the PR merges, it should be updated to reflect the decision made. If work on a design doc extends to
-multiple PRs, the doc should open with a short note on what's happening, to be removed once work is
-finished. Once a design doc is implemented, its contents are frozen and any later change in the same
-area gets a new doc. Links in design docs aren't checked or updated; git history shows what a link
-pointed to when its doc was written.
+**ADRs.** Records of the hard-to-reverse architecture decisions in force are in `docs/decisions/`.
+See `docs/decisions/README.md` for more detail when asked to write or change ADRs.

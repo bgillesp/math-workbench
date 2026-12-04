@@ -2,8 +2,8 @@
 
 The system as it currently stands: a codemap with one section per crate, and the invariants that
 span crates. It's the first stop for getting oriented. Update it in the same PR as any change it
-describes. The reasoning behind the structure lives in the [ADRs](../decisions/README.md) in
-force, in `docs/decisions/active/`.
+describes. The reasoning behind hard-to-reverse choices is recorded in
+[ADRs](../decisions/README.md), and each section links the ones it rests on.
 
 ## Codemap
 
@@ -12,7 +12,7 @@ Crates live in `crates/`, one directory each, and each is listed after the crate
 ### `mw-math`
 
 A placeholder for the math library, created during the repository bootstrap so the checks have a
-crate to run on. Its scope is set by the crate-structure ADR.
+crate to run on. Its scope hasn't been decided yet.
 
 ### `xtask`
 
