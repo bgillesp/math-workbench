@@ -6,7 +6,7 @@ Supersedes: ADR-NNNN (only if this replaces earlier ADRs, which its PR deletes; 
 
 ## Context
 
-The problem, the forces at play, and what's known, linking the issue it came from.
+The problem, the forces at play, and what's known, linking any relevant external resources.
 
 ## Decision
 
