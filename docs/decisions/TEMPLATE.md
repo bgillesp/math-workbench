@@ -2,11 +2,11 @@
 
 Date: YYYY-MM-DD
 
-Supersedes: ADR-NNNN (only if this replaces earlier ADRs, which move to `inactive/`; else delete)
+Supersedes: ADR-NNNN (only if this replaces earlier ADRs, which its PR deletes; else delete)
 
 ## Context
 
-The problem, the forces at play, and what's known, linking the issue or design doc it came from.
+The problem, the forces at play, and what's known, linking any relevant external resources.
 
 ## Decision
 
