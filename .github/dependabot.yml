@@ -1,9 +1,11 @@
+# Version updates currently run infrequently, to reduce noise. Security updates (a repository
+# setting) open a PR as soon as an advisory appears, outside this schedule.
 version: 2
 updates:
   - package-ecosystem: cargo
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     # Wait a week after each release, so a malicious release is likely caught and yanked first.
     # This doesn't limit what lands in Cargo.lock: a lockfile update can move to a newer compatible
     # release still inside the cooldown, while the PR names the version Dependabot chose
@@ -20,7 +22,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: quarterly
     cooldown:
       default-days: 7
     commit-message:
